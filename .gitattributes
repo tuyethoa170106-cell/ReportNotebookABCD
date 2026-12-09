@@ -1,0 +1,5 @@
+# keep registered files byte for byte (a CRLF conversion by git on Windows would change their SHA-256)
+out/*.md -text
+out/*.sha256 -text
+out/*.txt -text
+data/*.csv -text

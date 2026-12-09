@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite it as below."
+title: "Replication package: carbon intensity of Japanese electricity after Fukushima, a synthetic control with a locked analysis plan (TAIMMA 2027)"
+version: "v5"
+authors:
+  - family-names: "Nguyễn"
+    given-names: "Thị Tuyết Hoa"
+    affiliation: "FPT University, Ho Chi Minh City, Vietnam"
+    email: "tuyethoa170106@gmail.com"
+  - family-names: "Lê"
+    given-names: "Võ Minh Thư"
+    affiliation: "FPT University, Ho Chi Minh City, Vietnam"
+    email: "thulvm@fpt.edu.vn"
+keywords:
+  - synthetic control
+  - Fukushima accident
+  - electricity carbon intensity
+  - nuclear phase-out
+  - locked analysis plan
+references:
+  - type: dataset
+    title: "Data on energy by Our World in Data (owid/energy-data)"
+    authors:
+      - name: "Our World in Data"
+    url: "https://github.com/owid/energy-data"
+    license: CC-BY-4.0
